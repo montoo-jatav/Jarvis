@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-<title>J.A.R.V.I.S — Personal AI</title>
+<title>mayra-personal ai</title>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:ital,wght@0,300;0,400;1,300;1,400;1,600&display=swap');
 
@@ -133,14 +133,14 @@
   }
 
   .ctrl-btn:hover, .ctrl-btn.active {
-    background: var(--blue);
+    background: var(--green);
     color: white;
-    border-color: var(--blue);
+    border-color: var(--red);
   }
 
   .status-text {
     font-size: 0.58em;
-    color: var(--blue-glow);
+    color: var(--pink-glow);
     letter-spacing: 1px;
     font-style: italic;
   }
@@ -184,7 +184,7 @@
     padding: 5px;
     background: white;
     border: 1px solid var(--border);
-    border-bottom: 2px solid var(--blue);
+    border-bottom: 2px solid var(--green);
     margin-bottom: 5px;
     box-shadow: 0 2px 10px var(--shadow);
   }
@@ -217,7 +217,7 @@
 
   .wave-label {
     font-size: 0.62em;
-    color: var(--blue);
+    color: var(--orange);
     letter-spacing: 2px;
     font-style: italic;
     margin-left: 10px;
@@ -235,7 +235,7 @@
 
   .chat-area::-webkit-scrollbar { width: 4px; }
   .chat-area::-webkit-scrollbar-track { background: var(--bg2); }
-  .chat-area::-webkit-scrollbar-thumb { background: var(--blue); border-radius: 3px; }
+  .chat-area::-webkit-scrollbar-thumb { background: var(--red); border-radius: 3px; }
 
   .welcome {
     text-align: center;
@@ -272,9 +272,9 @@
 
   .quick-btn {
     padding: 6px 13px;
-    background: white;
+    background: gray;
     border: 1px solid var(--border);
-    color: var(--blue);
+    color: var(--pink);
     font-family: 'Exo 2', sans-serif;
     font-style: italic; font-size: 0.72em;
     cursor: pointer; transition: all 0.2s;
@@ -283,7 +283,7 @@
   }
 
   .quick-btn:hover {
-    background: var(--blue); color: white; border-color: var(--blue);
+    background: var(--pink); color: black; border-color: var(--green);
     transform: translateY(-2px); box-shadow: 0 4px 14px var(--shadow);
   }
 
@@ -311,14 +311,14 @@
   }
 
   .message.assistant .bubble {
-    background: white;
+    background: gray;
     border: 1px solid var(--border); border-left: 3px solid var(--blue);
     color: var(--text);
     clip-path: polygon(10px 0, 100% 0, 100% 100%, 0 100%, 0 10px);
     box-shadow: 0 2px 10px var(--shadow);
   }
 
-  .msg-label { font-size: 0.6em; color: var(--blue); letter-spacing: 2px; margin-bottom: 3px; opacity: 0.7; font-style: italic; }
+  .msg-label { font-size: 0.6em; color: var(--red); letter-spacing: 2px; margin-bottom: 3px; opacity: 0.7; font-style: italic; }
 
   .bubble-actions { display: flex; gap: 6px; margin-top: 7px; }
 
